@@ -1,8 +1,7 @@
 import java.sql.*;
-import javax.swing.JFrame;
 import java.util.*;
 
-public class connectivity extends JFrame {
+public class connectivity {
 	private static final long serialVersionUID = 1L;
 
 	public static void main(String[] args) {
@@ -80,4 +79,5 @@ public class connectivity extends JFrame {
 
 	}
 }
+
 
