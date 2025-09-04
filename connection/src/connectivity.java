@@ -7,9 +7,9 @@ public class connectivity extends JFrame {
 
 	public static void main(String[] args) {
 		try {
-			String URL = "jdbc:mysql://localhost:3306/yogesh";
-			String USERNAME = "root";
-			String PASSWORD = "patel5082@";
+			String URL = "jdbc:mysql://localhost:3306/Yourdatabsename(Ex- College)";
+			String USERNAME = "Enter Your Username (Ex- root)";
+			String PASSWORD = "Enter Your password (Ex- xyzs)";
 			Connection connection = DriverManager.getConnection(URL, USERNAME, PASSWORD);
 			Statement stmt = connection.createStatement();
 			System.out.println("Connecton Successfully Established.......");
@@ -80,3 +80,4 @@ public class connectivity extends JFrame {
 
 	}
 }
+
